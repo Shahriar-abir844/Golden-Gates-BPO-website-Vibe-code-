@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Golden Gates Home Solution">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4d77a"/>
+      <stop offset="0.5" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#a9821c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#ffffff" stroke="#d4af37" stroke-width="2"/>
+  <!-- gate posts -->
+  <rect x="26" y="40" width="9" height="48" rx="2" fill="url(#gold)"/>
+  <rect x="85" y="40" width="9" height="48" rx="2" fill="url(#gold)"/>
+  <!-- gate arch -->
+  <path d="M30 44 Q60 18 90 44" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  <!-- gate bars -->
+  <path d="M40 50 V88 M50 50 V88 M60 48 V88 M70 50 V88 M80 50 V88" stroke="url(#gold)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M37 60 H83 M37 74 H83" stroke="url(#gold)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- house roof emblem -->
+  <path d="M48 50 L60 40 L72 50" fill="none" stroke="#1c1a17" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- base line -->
+  <rect x="22" y="90" width="76" height="6" rx="3" fill="url(#gold)"/>
+</svg>
